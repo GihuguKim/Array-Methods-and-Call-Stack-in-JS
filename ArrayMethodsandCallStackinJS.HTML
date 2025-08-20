@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Methods and Call Stack in JS</title>
+</head>
+<body>
+    <h1>Array Methods and Call Stack in JS</h1>
+    <p>This document provides an overview of array methods in JavaScript and how they interact with the call stack.</p>
+    <h2>Javascript Array Methods and Call Stack</h2>
+    <p id="demo"></p>
+    <p id="myjoin"></p>
+    <p id="myfirstpop"></p>
+    <p id="mysecondpop"></p>
+    <script>
+        var cars = [
+            "BMW",
+            "GMC",
+            "MERCEDES"
+        ]
+        document.getElementById("demo").innerHTML = cars[0];
+        document.getElementById("myjoin").innerHTML = cars.join(" - ");
+        document.getElementById("myfirstpop").innerHTML = cars.pop();
+        document.getElementById("mysecondpop").innerHTML = cars.pop();
+    </script>
+</body>
+</html>
